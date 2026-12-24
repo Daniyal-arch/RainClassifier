@@ -3,6 +3,8 @@
 ## Overview
 This project implements machine learning models to predict rainfall in Australia using historical weather data. It compares the performance of Random Forest and Logistic Regression classifiers to predict whether it will rain today based on various weather parameters.
 
+Pipeline design, evaluation and known limitations: [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Dataset
 The dataset contains daily weather observations from multiple Australian weather stations. 
 Source: [Weather Dataset](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/_0eYOqji3unP1tDNKWZMjg/weatherAUS-2.csv)
